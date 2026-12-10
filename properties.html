@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <style>
+      .top-header {
+        background-color: white;
+        padding: 5px;
+        border-bottom: 2px solid whitesmoke;
+        font-size: 13px;
+      }
+      .contact-info {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+      }
+      .contact-info a {
+        text-decoration: none;
+        color: gray;
+      }
+      .social-icons {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+      }
+      .social-icons a {
+        width: 30px;
+        height: 30px;
+        background-color: gray;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+      .social-icons a:hover {
+        background-color: orangered;
+        color: white;
+        transform: translateY(-3px);
+      }
+      .navbar-nav {
+        margin-left: auto;
+      }
+      .propertiespage {
+        width: 100%;
+        height: 400px;
+        background-image: url("page-heading-bg.jpg");
+
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* padding-left: 15%; */
+        color: white;
+      }
+      .location2 {
+        background-color: white;
+        color: orangered;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+      .property1 h1 {
+        font-size: 50px;
+        font-weight: bold;
+        line-height: 1.3;
+      }
+      .bestdealbox {
+        padding: 100px;
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .box4,
+      .box5,
+      .box6,
+      .box7 {
+        height: 50px;
+        width: 150px;
+        background-color: rgb(240, 206, 194);
+        margin: 10px;
+        border-radius: 10px;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box4 {
+        background-color: #f35525;
+      }
+      .box5,
+      .box6,
+      .box7 {
+        background-color: black;
+      }
+      .property-card {
+        width: 100%;
+        background-color: #f8f8f8;
+        border-radius: 10px;
+        overflow: hidden;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .property-card img {
+        width: 100%;
+        height: 195px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+
+      .card-body {
+        padding-top: 10px;
+      }
+
+      .price {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .price span {
+        background-color: #ffddd3;
+        padding: 5px 10px;
+        font-size: 12px;
+      }
+
+      .price h5 {
+        color: orangered;
+      }
+
+      .property-card h5 {
+        font-size: 16px;
+      }
+
+      .property-card p {
+        font-size: 13px;
+      }
+
+      .property-card button {
+        display: block;
+        margin: 20px auto 0;
+        padding: 12px 25px;
+        background-color: #222;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+      }
+
+      .property-card button:hover {
+        background-color: orangered;
+      }
+      .cards1 {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 15px;
+      }
+      .cards2 {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 15px;
+      }
+       .cards3 {
+        display: flex;
+        justify-content: space-evenly;
+        padding: 15px;
+      }
+      .cardA, .cardB, .cardC, .cardD, .cardE, .cardF, .cardG, .cardH, .cardI {
+        box-shadow: 0px 0px 10px lightgray;
+        border-radius: 10px;
+      }
+      .footer{
+  height: 70px;
+  width:100%;
+  background-color:rgb(79, 79, 79);
+  color: white;
+  display:flex;
+  justify-content:center;
+  align-items: center;
+}
+.cardsgroup button{
+  background-color: #222;
+  color:#f8f8f8;
+  padding:7px;
+  border-radius:10px;
+}
+    </style>
+  </head>
+  <body>
+    <div class="top-header">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left side-->
+          <div class="col-md-6">
+            <div class="contact-info">
+              <a href="mailto:info@company.com">
+                <i class="bi bi-envelope-fill"></i>
+                info@company.com
+              </a>
+
+              <a href="#">
+                <i class="bi bi-map-fill"></i>
+                Sunny isles Beach,FL 33160
+              </a>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">VILLA</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNavAltMarkup"
+        aria-controls="navbarNavAltMarkup"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+        <div class="navbar-nav">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+          <a class="nav-link" href="./properties.html">properties</a>
+          <a class="nav-link" href="./propertydetails.html"
+            >property details</a
+          >
+          <a class="nav-link" href="./contactus.html">contact us</a>
+          <a class="nav-link" href="#">schedule a visit</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <div class="propertiespage">
+    <div class="property1">
+      <span class="location2">HOME / PROPERTIES</span>
+
+      <h1>PROPERTIES</h1>
+    </div>
+  </div>
+  <div class="bestdealbox">
+    <div class="box4">SHOW ALL</div>
+    <div class="box5">Appartment</div>
+    <div class="box6">Villa House</div>
+    <div class="box7">Penthouse</div>
+  </div>
+  <div class="cardsgroup">
+    <div class="cards1">
+      <div class="cardA" style="width: 18rem">
+        <img
+          src="single-property.jpg"
+          class="card-img-top rounded-3"
+          alt="..."
+        />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$2.264.000</h5>
+          </div>
+          <h5>18 Old Street Miami,OR 97219</h5>
+          <p>Bedrooms: 8 &nbsp; Bathrooms: 8</p>
+          <p>Area: 545m2 &nbsp; Floor: 3 &nbsp; Parking: 6 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardB" style="width: 18rem">
+        <img src="property-02.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$1.180.000</h5>
+          </div>
+          <h5>54 New Street Florida,OR 27001</h5>
+          <p>Bedrooms: 6 &nbsp; Bathrooms: 5</p>
+          <p>Area: 450m2 &nbsp; Floor: 3 &nbsp; Parking: 8 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardC" style="width: 18rem">
+        <img src="property-03.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$1.460.000</h5>
+          </div>
+          <h5>26 Mid Street Portland,OR 38540</h5>
+          <p>Bedrooms: 5 &nbsp; Bathrooms: 4</p>
+          <p>Area: 225m2 &nbsp; Floor: 3 &nbsp; Parking: 10 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+    </div>
+     <div class="cards2">
+      <div class="cardD" style="width: 18rem">
+        <img
+          src="property-04.jpg"
+          class="card-img-top rounded-3"
+          alt="..."
+        />
+        <div class="card-body">
+          <div class="price">
+            <span>Apartment</span>
+            <h5>$584.500</h5>
+          </div>
+          <h5>12 Hope Street portland,OR 12650</h5>
+          <p>Bedrooms: 4 &nbsp; Bathrooms: 3</p>
+          <p>Area: 125m2 &nbsp; Floor: 25th &nbsp; Parking: 2 cars</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardE" style="width: 18rem">
+        <img src="property-05.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Penthouse</span>
+            <h5>$925.600</h5>
+          </div>
+          <h5>34 Hope Street Portland,OR 42680</h5>
+          <p>Bedrooms: 4 &nbsp; Bathrooms: 4</p>
+          <p>Area: 180m2 &nbsp; Floor: 38th &nbsp; Parking: 2cars</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardF" style="width: 18rem">
+        <img src="property-06.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Modern Condo</span>
+            <h5>$450.000</h5>
+          </div>
+          <h5>22 Hope Street Portland,OR 16540</h5>
+          <p>Bedrooms: 3 &nbsp; Bathrooms: 2</p>
+          <p>Area: 165m2 &nbsp; Floor: 26th &nbsp; Parking: 3 cars</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+    </div>
+     <div class="cards3">
+      <div class="cardG" style="width: 18rem">
+        <img
+          src="property-03.jpg"
+          class="card-img-top rounded-3"
+          alt="..."
+        />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$980.000</h5>
+          </div>
+          <h5>14 Mid Street Miami,OR 36450</h5>
+          <p>Bedrooms: 8 &nbsp; Bathrooms: 8</p>
+          <p>Area: 550m2 &nbsp; Floor: 3 &nbsp; Parking: 12 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardH" style="width: 18rem">
+        <img src="property-02.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$1.152.000</h5>
+          </div>
+          <h5>26 Old Street Miami,OR 12870</h5>
+          <p>Bedrooms: 12 &nbsp; Bathrooms: 15</p>
+          <p>Area: 380m2 &nbsp; Floor: 3 &nbsp; Parking: 14 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+      <div class="cardI" style="width: 18rem">
+        <img src="single-property.jpg" class="card-img-top rounded-3" alt="..." />
+        <div class="card-body">
+          <div class="price">
+            <span>Luxury Villa</span>
+            <h5>$3.450.000</h5>
+          </div>
+          <h5>34 New Street Miami,OR 24650</h5>
+          <p>Bedrooms:10 &nbsp; Bathrooms: 12</p>
+          <p>Area: 860m2 &nbsp; Floor: 3 &nbsp; Parking: 10 spots</p>
+          <hr />
+          <button>Schedule a Visit</button>
+        </div>
+      </div>
+    </div>
+    <nav aria-label="Page navigation example">
+  <ul class="pagination justify-content-center">
+    <li class="page-item disabled">
+      <a class="page-link">Previous</a>
+    </li>
+    <li class="page-item"><a class="page-link" href="#">1</a></li>
+    <li class="page-item"><a class="page-link" href="#">2</a></li>
+    <li class="page-item"><a class="page-link" href="#">3</a></li>
+    <li class="page-item">
+      <a class="page-link" href="#">Next</a>
+    </li>
+  </ul>
+</nav>
+ <div class="footer">
+          <h7>Copyright @ 2048 Villa Agency Co.Ltd.All rights reserved.Design: SHABHAREESH S</h7>
+        </div>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"
+  ></script>
+</html>
